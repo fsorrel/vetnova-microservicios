@@ -1,0 +1,9 @@
+target/
+.data/
+data/
+*.log
+.idea/
+.vscode/
+.DS_Store
+*.iml
+.env
